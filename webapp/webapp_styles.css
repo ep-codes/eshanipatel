@@ -1469,7 +1469,6 @@ main > .container {
 
 .project-hero-image {
   overflow: hidden;
-  min-height: 420px;
   border: 1px solid var(--ink);
   border-radius: 24px;
   background: var(--lav);
@@ -1477,10 +1476,9 @@ main > .container {
 }
 
 .project-hero-image img {
+  display: block;
   width: 100%;
-  height: 100%;
-  min-height: 420px;
-  object-fit: cover;
+  height: auto;
 }
 
 .project-section {
@@ -1567,6 +1565,63 @@ main > .container {
   aspect-ratio: 16 / 10;
   object-fit: cover;
   background: var(--lav);
+}
+
+#screenshots .media-card img {
+  aspect-ratio: auto;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+
+#screenshots .media-grid {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.wireframe-button {
+  width: 100%;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  cursor: zoom-in;
+}
+
+.wireframe-dialog {
+  width: min(92vw, 1100px);
+  max-height: 92vh;
+  padding: 18px;
+  border: 1px solid var(--ink);
+  border-radius: 18px;
+  background: var(--paper);
+  box-shadow: var(--shadow);
+  overflow: auto;
+}
+
+.wireframe-dialog::backdrop {
+  background: rgba(48, 57, 68, 0.78);
+}
+
+.wireframe-dialog img {
+  width: 100%;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.wireframe-dialog-close {
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  float: right;
+  width: 38px;
+  height: 38px;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 1.8rem;
+  line-height: 1;
+  cursor: pointer;
 }
 
 .media-caption {
@@ -1669,11 +1724,6 @@ main > .container {
     grid-template-columns: 1fr;
   }
 
-  .project-hero-image,
-  .project-hero-image img {
-    min-height: 330px;
-  }
-
   .process-grid {
     grid-template-columns: 1fr;
   }
@@ -1690,6 +1740,10 @@ main > .container {
   }
 
   .media-grid {
+    grid-template-columns: 1fr;
+  }
+
+  #screenshots .media-grid {
     grid-template-columns: 1fr;
   }
 

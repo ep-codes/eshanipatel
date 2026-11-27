@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ART APP project case study by Eshani Patel.">
-  <title>ART APP — Eshani Patel</title>
+  <meta name="description" content="Pintora project case study by Eshani Patel.">
+  <title>Pintora — Eshani Patel</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Pacifico&display=swap" rel="stylesheet">
@@ -42,12 +42,12 @@
         <p class="eyebrow">Web & App Development</p>
         <h1 class="project-hero-title">Pintora</h1>
         <div class="project-actions">
-          <a class="button button-dark" href="#demo">View demo ↓</a>
+          <a class="button button-dark" href="https://pintora-website.vercel.app/" target="_blank" rel="noopener noreferrer">View Website</a>
           <a class="button" href="#screenshots">View visuals ↓</a>
         </div>
       </div>
       <div class="project-hero-image">
-        <img src="../architecture/AuburnHighland.png" alt="ART APP project preview">
+        <img src="pintora/Pintora_dashboard.png" alt="Pintora dashboard cover image">
       </div>
     </section>
 
@@ -64,7 +64,7 @@
 
     <div class="about-card">
       <p>
-       An interactive art-learning platform that makes learning art more accessible through free tutorials, creative resources, color theory, and material guides. Users can learn at their own pace, share their recreations, and connect with a community of fellow artists.
+       Pintora is a digital art-learning platform designed to make art education more accessible, engaging, and approachable for individuals of all skill levels. The platform offers structured courses across traditional and digital art mediums, allowing users to develop their creative skills at their own pace. The project explores the intersection of art, technology, and education through visual branding, UI/UX design, and web development. With an emphasis on intuitive navigation, organized learning pathways, and a cohesive visual identity, Pintora aims to create a supportive digital environment that encourages artistic exploration, skill development, and creativity.
       </p>
 
     </div>
@@ -104,22 +104,19 @@
 
     <article class="tech-card">
       <h3>HTML</h3>
-      <p>Technology used in this project.</p>
+      <p>Establishes the website’s structure, organizing navigation menus, course pages, dashboards, and learning materials.</p>
     </article>
 
     <article class="tech-card">
       <h3>CSS</h3>
-      <p>Technology used in this project.</p>
+      <p>Defines the platform’s visual appearance through typography, color palettes, responsive layouts, and interactive styling.</p>
     </article>
 
-    <article class="tech-card">
-      <h3>JavaScript</h3>
-      <p>Technology used in this project.</p>
-    </article>
+
 
     <article class="tech-card">
       <h3>Figma</h3>
-      <p>Diagraming and design tool. Used to build wireframes and UI designs for website and app.</p>
+      <p>Diagramming and design tool. Used to build wireframes and UI designs for website and app.</p>
     </article>
 
   </div>
@@ -149,45 +146,59 @@
     <section class="project-section" id="screenshots">
       <div class="project-section-heading">
         <p class="eyebrow">04 • Visuals</p>
-        <h2>Wireframes &amp; screenshots.</h2>
+        <h2>Wireframes.</h2>
       </div>
       <div class="media-grid">
         <article class="media-card">
-          <img src="architecture/AuburnHighland.png" alt="ART APP project preview">
-          <div class="media-caption">Main project preview — replace this image with a wireframe, UI screen, level screenshot, or final design.</div>
+          <button class="wireframe-button" type="button" data-full-image="pintora/DESKTOP HOME.png" aria-label="View larger Pintora desktop home wireframe">
+            <img src="pintora/DESKTOP HOME.png" alt="Pintora desktop home wireframe">
+          </button>
         </article>
         <article class="media-card">
-          <div class="video-placeholder" style="background: var(--lav); color: var(--ink);">
-            <div><strong>Add screenshot / wireframe</strong><p>Replace this block with another image using the same <code>&lt;img&gt;</code> structure.</p></div>
-          </div>
-          <div class="media-caption">Additional project visual.</div>
+          <button class="wireframe-button" type="button" data-full-image="pintora/DASHBOARD.png" aria-label="View larger Pintora dashboard wireframe">
+            <img src="pintora/DASHBOARD.png" alt="Pintora dashboard wireframe">
+          </button>
+        </article>
+        <article class="media-card">
+          <button class="wireframe-button" type="button" data-full-image="pintora/LEARN.png" aria-label="View larger Pintora learn wireframe">
+            <img src="pintora/LEARN.png" alt="Pintora learn wireframe">
+          </button>
+        </article>
+        <article class="media-card">
+          <button class="wireframe-button" type="button" data-full-image="pintora/MATERIALS.png" aria-label="View larger Pintora materials wireframe">
+            <img src="pintora/MATERIALS.png" alt="Pintora materials wireframe">
+          </button>
+        </article>
+        <article class="media-card">
+          <button class="wireframe-button" type="button" data-full-image="pintora/COMMUNTIY.png" aria-label="View larger Pintora community wireframe">
+            <img src="pintora/COMMUNTIY.png" alt="Pintora community wireframe">
+          </button>
+        </article>
+        <article class="media-card">
+          <button class="wireframe-button" type="button" data-full-image="pintora/PROFILE.png" aria-label="View larger Pintora profile wireframe">
+            <img src="pintora/PROFILE.png" alt="Pintora profile wireframe">
+          </button>
         </article>
       </div>
     </section>
 
-    <section class="project-section" id="demo">
-      <div class="project-section-heading">
-        <p class="eyebrow">05 • Demo</p>
-        <h2>Video demo.</h2>
-      </div>
-      <div class="video-container">
-        <div class="video-placeholder">
-          <div>
-            <strong>Add your project demo video here</strong>
-            <p>Replace this placeholder with a video element and point the <code>src</code> to your MP4/WebM demo file.</p>
-          </div>
-        </div>
-      </div>
-    </section>
+    <dialog class="wireframe-dialog" id="wireframe-dialog" aria-label="Larger wireframe preview">
+      <button class="wireframe-dialog-close" type="button" aria-label="Close larger wireframe preview">×</button>
+      <img id="wireframe-dialog-image" src="" alt="">
+    </dialog>
 
     <section class="project-section">
       <div class="project-section-heading">
-        <p class="eyebrow">06 • Results</p>
+        <p class="eyebrow">05 • Results</p>
         <h2>Key takeaways.</h2>
       </div>
       <div class="recruiter-summary">
         <h2>What this project demonstrates.</h2>
-        <ul><li>Responsive front-end development</li><li>UI planning and visual hierarchy</li><li>Design-to-development workflow</li></ul>
+        <ul>
+            <li>Developing a cohesive visual identity through branding and typography</li>
+            <li>Designing intuitive user interfaces and wireframes through a user-centered approach.</li>
+            <li>Integrating technology, creativity, and education into a unified digital learning experience.</li>
+        </ul>
       </div>
     </section>
 
@@ -219,6 +230,26 @@
       if (!dropdown?.contains(event.target)) {
         dropdown?.classList.remove('open');
         toggle?.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    const wireframeDialog = document.querySelector('#wireframe-dialog');
+    const wireframeDialogImage = document.querySelector('#wireframe-dialog-image');
+    const wireframeDialogClose = document.querySelector('.wireframe-dialog-close');
+
+    document.querySelectorAll('.wireframe-button').forEach((button) => {
+      button.addEventListener('click', () => {
+        const image = button.querySelector('img');
+        wireframeDialogImage.src = button.dataset.fullImage;
+        wireframeDialogImage.alt = image.alt;
+        wireframeDialog.showModal();
+      });
+    });
+
+    wireframeDialogClose?.addEventListener('click', () => wireframeDialog.close());
+    wireframeDialog?.addEventListener('click', (event) => {
+      if (event.target === wireframeDialog) {
+        wireframeDialog.close();
       }
     });
   </script>
