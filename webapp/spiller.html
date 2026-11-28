@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Spiller is an AI-powered previsualization tool that turns screenplay pages into explorable 3D scenes.">
+  <title>Spiller — Eshani Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../webapp/webapp_styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="logo" href="../index.html">Eshani Patel</a>
+      <div class="nav-center">
+        <a href="../index.html">Home</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
+            Works <span>▾</span>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="../architecture.html">Architecture</a>
+            <a href="../uiux_graphicdesign.html">UI/UX &amp; Graphic Design</a>
+            <a href="../WebAppDev.html">Web &amp; App Development</a>
+            <a href="../illustrations.html">Illustrations</a>
+          </div>
+        </div>
+        <a href="../WebsiteResume_2026.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+        <a href="../index.html#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="../index.html#contact">Let's talk <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main class="project-detail-main">
+    <a class="project-back" href="../WebAppDev.html">← Back to Web &amp; App Development</a>
+
+    <section class="project-hero">
+      <div class="project-hero-copy">
+        <p class="eyebrow">Web & App Development</p>
+        <h1 class="project-hero-title">Spiller</h1>
+        <div class="project-actions">
+          <a class="button button-dark" href="https://spiller-project-one.vercel.app/" target="_blank" rel="noopener noreferrer">View Website</a>
+          <a class="button" href="#screenshots">View visuals ↓</a>
+        </div>
+      </div>
+      <div class="project-hero-image">
+        <img src="spiller/Spiller_Home.png" alt="Spiller home screen">
+      </div>
+    </section>
+
+    <section class="case-section about-section">
+  <div class="project-section-heading">
+    <div>
+      <p class="eyebrow">01 • ABOUT</p>
+      <h2>The project.</h2>
+    </div>
+
+  </div>
+
+  <div class="about-layout">
+
+    <div class="about-card">
+      <p>
+        Spiller is an AI-powered previsualization tool that turns screenplay pages into explorable 3D scenes in under 60 seconds. Filmmakers paste in a script, and an AI agent built on Google's Agent Development Kit and Gemini reads the first scene. It works out the setting, time of day, characters, props, scale and where everything sits. The app checks the agent's output against a fixed format, and Three.js turns it into an interactive blockout you can orbit, zoom and view through wide, close and overhead camera shots. The project looks at where AI, film production and web development meet. Its goal is to make previsualization, usually only affordable on big-budget productions, available to independent filmmakers and small creative teams so they can test shots, line up their crews and pitch their ideas before stepping on set.
+      </p>
+
+    </div>
+
+    <aside class="glance-card">
+
+      <div class="glance-item">
+        <strong>TYPE</strong>
+        <span>Web App / AI / 3D</span>
+      </div>
+
+      <div class="glance-item">
+        <strong>TECH STACK</strong>
+        <span>Next.js, Gemini + Google ADK, Three.js</span>
+      </div>
+
+      <div class="glance-item">
+        <strong>ROLE</strong>
+        <span>UI/UX Designer</span>
+      </div>
+    </aside>
+
+  </div>
+</section>
+
+    <section class="case-section tech-section">
+
+  <div class="project-section-heading">
+    <div>
+      <p class="eyebrow">02 • TECH STACK</p>
+      <h2>Built with.</h2>
+    </div>
+
+  </div>
+
+  <div class="tech-grid">
+
+
+    <article class="tech-card">
+      <h3>Next.js</h3>
+      <p>Powers the app's pages and the server-only API route that runs the scene agent, so the API key never reaches the browser.</p>
+    </article>
+
+    <article class="tech-card">
+      <h3>Gemini + Google ADK</h3>
+      <p>An AI agent built with Google's Agent Development Kit uses Gemini to read a screenplay and return a structured scene plan of characters, props, lighting and layout.</p>
+    </article>
+
+    <article class="tech-card">
+      <h3>Three.js</h3>
+      <p>Turns the scene plan into an interactive 3D blockout with orbit controls and wide, close and overhead camera angles.</p>
+    </article>
+
+    
+  </div>
+
+</section>
+
+    <section class="project-section">
+      <div class="project-section-heading">
+        <p class="eyebrow">03 • Process</p>
+        <h2>The approach.</h2>
+      </div>
+      <div class="process-grid"><article class="process-card">
+          <span class="process-number">01</span>
+          <h3>Script analysis</h3>
+          <p>Define what a scene needs to be staged: the environment, characters, props, scale and how they relate in space.</p>
+        </article><article class="process-card">
+          <span class="process-number">02</span>
+          <h3>Agent Design</h3>
+          <p>Build a Gemini agent with Google ADK that turns screenplay text into a validated, structured scene plan.</p>
+        </article><article class="process-card">
+          <span class="process-number">03</span>
+          <h3>3D Build</h3>
+          <p>Render the plan in Three.js as an explorable blockout with camera presets, and keep a rule-based fallback for when the AI is unavailable.</p>
+        </article></div>
+    </section>
+
+    <section class="project-section" id="screenshots">
+      <div class="project-section-heading">
+        <p class="eyebrow">04 • Visuals</p>
+        <h2>Wireframes.</h2>
+      </div>
+      <div class="media-grid">
+        <article class="media-card">
+          <button class="wireframe-button" type="button" data-full-image="spiller/Home.png" aria-label="View larger Spiller home wireframe">
+            <img src="spiller/Home.png" alt="Spiller home wireframe">
+          </button>
+        </article>
+        <article class="media-card">
+          <button class="wireframe-button" type="button" data-full-image="spiller/Upload Script.png" aria-label="View larger Spiller script upload wireframe">
+            <img src="spiller/Upload Script.png" alt="Spiller script upload wireframe">
+          </button>
+        </article>
+        <article class="media-card">
+          <button class="wireframe-button" type="button" data-full-image="spiller/Upload Script (1).png" aria-label="View larger alternate Spiller script upload wireframe">
+            <img src="spiller/Upload Script (1).png" alt="Alternate Spiller script upload wireframe">
+          </button>
+        </article>
+      </div>
+    </section>
+
+    <dialog class="wireframe-dialog" id="wireframe-dialog" aria-label="Larger wireframe preview">
+      <button class="wireframe-dialog-close" type="button" aria-label="Close larger wireframe preview">×</button>
+      <img id="wireframe-dialog-image" src="" alt="">
+    </dialog>
+
+    <section class="project-section">
+      <div class="project-section-heading">
+        <p class="eyebrow">05 • Results</p>
+        <h2>Key takeaways.</h2>
+      </div>
+      <div class="recruiter-summary">
+        <h2>What this project demonstrates.</h2>
+        <ul>
+            <li>Developing a cohesive visual identity through branding and typography</li>
+            <li>Designing intuitive user interfaces and wireframes through a user-centered approach.</li>
+            <li>Integrating technology, creativity, and education into a unified digital learning experience.</li>
+        </ul>
+      </div>
+    </section>
+
+    <div class="project-next">
+      <a href="../WebAppDev.html">← All Web & App Development projects</a>
+      <a href="ball-game.html">Ball Obstacle Game →</a>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 Eshani Patel</span>
+      <div>
+        <a href="https://www.linkedin.com/in/eshani-patel/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:eshani2020@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const dropdown = document.querySelector('.nav-dropdown');
+    const toggle = document.querySelector('.nav-dropdown-toggle');
+    toggle?.addEventListener('click', () => {
+      const open = dropdown.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    document.addEventListener('click', (event) => {
+      if (!dropdown?.contains(event.target)) {
+        dropdown?.classList.remove('open');
+        toggle?.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    const wireframeDialog = document.querySelector('#wireframe-dialog');
+    const wireframeDialogImage = document.querySelector('#wireframe-dialog-image');
+    const wireframeDialogClose = document.querySelector('.wireframe-dialog-close');
+
+    document.querySelectorAll('.wireframe-button').forEach((button) => {
+      button.addEventListener('click', () => {
+        const image = button.querySelector('img');
+        wireframeDialogImage.src = button.dataset.fullImage;
+        wireframeDialogImage.alt = image.alt;
+        wireframeDialog.showModal();
+      });
+    });
+
+    wireframeDialogClose?.addEventListener('click', () => wireframeDialog.close());
+    wireframeDialog?.addEventListener('click', (event) => {
+      if (event.target === wireframeDialog) {
+        wireframeDialog.close();
+      }
+    });
+  </script>
+</body>
+</html>
