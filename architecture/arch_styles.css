@@ -1598,6 +1598,55 @@ main > .container {
   scrollbar-width: thin;
 }
 
+.vertex-scroll-gallery-wrap {
+  position: relative;
+}
+
+.vertex-scroll-arrow {
+  position: absolute;
+  top: 133px;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: rgb(48 57 68 / 72%);
+  font-size: 2.75rem;
+  line-height: 1;
+  cursor: pointer;
+  text-shadow: 0 1px 5px rgb(255 255 255 / 90%);
+  transition: color 160ms ease, opacity 160ms ease;
+}
+
+.vertex-scroll-arrow-left {
+  left: 8px;
+}
+
+.vertex-scroll-arrow-right {
+  right: 8px;
+}
+
+.vertex-scroll-arrow:disabled {
+  color: rgb(48 57 68 / 18%);
+  cursor: default;
+}
+
+.vertex-scroll-arrow:not(:disabled):hover {
+  color: var(--ink);
+}
+
+.vertex-scroll-arrow:focus-visible {
+  outline: 2px solid var(--ink);
+  outline-offset: 2px;
+}
+
+.vertex-scroll-arrow[hidden] {
+  display: none;
+}
+
 .vertex-gallery-item,
 .vertex-gallery-placeholder {
   margin: 0;
