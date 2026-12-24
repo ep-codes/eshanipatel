@@ -1232,6 +1232,24 @@ main > .container {
   display: block;
 }
 
+.project-image-placeholder {
+  background: linear-gradient(135deg, var(--lav) 0%, var(--rose) 100%);
+}
+
+.project-placeholder-mark {
+  display: grid;
+  width: 150px;
+  height: 150px;
+  place-items: center;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  font-family: "Playfair Display", serif;
+  font-size: 5rem;
+  font-style: italic;
+  line-height: 1;
+  transform: rotate(-8deg);
+}
+
 .project-card:nth-child(2n) .project-image {
   background: var(--blue);
 }
@@ -1459,6 +1477,8 @@ main > .container {
 .project-hero-image {
   overflow: hidden;
   min-height: 430px;
+  display: grid;
+  place-items: center;
   border: 1px solid var(--ink);
   border-radius: 22px;
   background: var(--lav);
@@ -1531,6 +1551,194 @@ main > .container {
   background: var(--blue);
   font-size: 0.72rem;
   font-weight: 600;
+}
+
+.vertex-gallery {
+  margin-top: 70px;
+  padding-top: 30px;
+  border-top: 1px solid #30394433;
+}
+
+.vertex-gallery-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 20px;
+}
+
+.vertex-gallery-heading h2 {
+  margin: 0;
+  font-size: 2.2rem;
+  line-height: 1;
+}
+
+.gallery-description {
+  margin: 12px 0 22px;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+.vertex-drawing-category {
+  margin-top: 34px;
+}
+
+.vertex-drawing-category h3 {
+  margin: 0 0 15px;
+  font-size: 1.25rem;
+}
+
+.vertex-scroll-gallery {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(280px, 38%);
+  gap: 18px;
+  overflow-x: auto;
+  padding-bottom: 14px;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+}
+
+.vertex-gallery-item,
+.vertex-gallery-placeholder {
+  margin: 0;
+  overflow: hidden;
+  height: 360px;
+  border: 1px solid var(--ink);
+  border-radius: 16px;
+  background: var(--paper);
+  scroll-snap-align: start;
+}
+
+.vertex-gallery-item img {
+  width: 100%;
+  height: 310px;
+  object-fit: contain;
+  object-position: center;
+  background: #fff;
+  display: block;
+}
+
+.vertex-gallery-item a {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+
+.vertex-gallery-item a:hover figcaption {
+  color: var(--ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.vertex-gallery-item figcaption,
+.vertex-gallery-placeholder figcaption {
+  height: 49px;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+  border-top: 1px solid #3039441f;
+  color: var(--muted);
+  font-size: 0.72rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.gallery-placeholder-art {
+  height: 310px;
+  display: grid;
+  place-items: center;
+  background:
+    linear-gradient(#30394418 1px, transparent 1px),
+    linear-gradient(90deg, #30394418 1px, transparent 1px),
+    var(--lav);
+  background-size: 24px 24px;
+}
+
+.gallery-placeholder-art span {
+  width: 62%;
+  height: 58%;
+  border: 2px solid var(--ink);
+  border-radius: 50% 50% 8px 8px;
+  transform: rotate(-4deg);
+}
+
+.gallery-placeholder-model {
+  background:
+    linear-gradient(#30394418 1px, transparent 1px),
+    linear-gradient(90deg, #30394418 1px, transparent 1px),
+    var(--rose);
+  background-size: 24px 24px;
+}
+
+.gallery-placeholder-model span {
+  height: 42%;
+  border-radius: 4px;
+  transform: rotate(0);
+  clip-path: polygon(50% 0, 100% 30%, 100% 100%, 0 100%, 0 30%);
+}
+
+.vertex-lightbox {
+  width: min(1200px, calc(100vw - 32px));
+  max-width: none;
+  max-height: calc(100dvh - 32px);
+  padding: 22px;
+  border: 1px solid var(--ink);
+  border-radius: 22px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.vertex-lightbox::backdrop {
+  background: rgba(22, 27, 33, 0.82);
+}
+
+.vertex-lightbox-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.vertex-lightbox-heading .eyebrow {
+  margin: 0;
+}
+
+.vertex-lightbox-close {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  appearance: none;
+  background: transparent;
+  color: var(--ink);
+  font-size: 1.7rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.vertex-lightbox-close:focus-visible {
+  border-width: 2px;
+}
+
+.vertex-lightbox-close:hover {
+  background: transparent;
+}
+
+.vertex-lightbox-image {
+  display: block;
+  width: 100%;
+  max-height: calc(100dvh - 145px);
+  margin: 12px auto;
+  object-fit: contain;
+}
+
+.vertex-lightbox .project-pdf-link {
+  width: fit-content;
 }
 
 .project-gallery {
@@ -1666,6 +1874,14 @@ main > .container {
   .project-info-grid {
     grid-template-columns: 1fr;
     gap: 35px;
+  }
+
+  .vertex-gallery-heading {
+    align-items: flex-start;
+  }
+
+  .vertex-scroll-gallery {
+    grid-auto-columns: 82%;
   }
 
   .project-hero-image,

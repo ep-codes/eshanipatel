@@ -1172,6 +1172,20 @@ main > .container {
   color: var(--blue);
 }
 
+.architecture-pdf-link {
+  display: inline-block;
+  margin: -24px 0 38px;
+  color: var(--ink);
+  font-size: 0.88rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.architecture-pdf-link:hover {
+  color: var(--coral);
+}
+
 .page-title.sage {
   color: var(--sage);
 }
@@ -1235,6 +1249,24 @@ main > .container {
   height: 100%;
   object-fit: cover;
   display: block;
+}
+
+.project-image-placeholder {
+  background: linear-gradient(135deg, var(--lav) 0%, var(--rose) 100%);
+}
+
+.project-placeholder-mark {
+  display: grid;
+  width: 150px;
+  height: 150px;
+  place-items: center;
+  border: 2px solid var(--ink);
+  border-radius: 50%;
+  font-family: "Playfair Display", serif;
+  font-size: 5rem;
+  font-style: italic;
+  line-height: 1;
+  transform: rotate(-8deg);
 }
 
 .project-card:nth-child(2n) .project-image {
