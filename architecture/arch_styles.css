@@ -1492,6 +1492,11 @@ main > .container {
   object-fit: cover;
 }
 
+.project-hero-image img.vertex-cover-photo {
+  object-fit: contain;
+  background: #fff;
+}
+
 .project-info-grid {
   display: grid;
   grid-template-columns: 1fr 2fr;
@@ -1665,6 +1670,21 @@ main > .container {
   object-position: center;
   background: #fff;
   display: block;
+}
+
+#vertex-models .vertex-gallery-item,
+#vertex-models .vertex-gallery-item a,
+#vertex-models .vertex-gallery-item img {
+  height: 360px;
+}
+
+#vertex-models .vertex-gallery-item img {
+  object-fit: cover;
+}
+
+#vertex-models .vertex-gallery-item img.landscape {
+  object-fit: contain;
+  background: #fff;
 }
 
 .vertex-gallery-item a {

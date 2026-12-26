@@ -1251,6 +1251,11 @@ main > .container {
   display: block;
 }
 
+.vertex-cover-photo {
+  object-fit: contain;
+  background: #fff;
+}
+
 .project-image-placeholder {
   background: linear-gradient(135deg, var(--lav) 0%, var(--rose) 100%);
 }
