@@ -1672,17 +1672,57 @@ main > .container {
   display: block;
 }
 
-#vertex-models .vertex-gallery-item,
-#vertex-models .vertex-gallery-item a,
-#vertex-models .vertex-gallery-item img {
-  height: 360px;
+.artisan-project-detail .artisan-renderings .vertex-gallery-item img {
+  object-fit: cover;
+  background: transparent;
 }
 
-#vertex-models .vertex-gallery-item img {
+.artisan-project-detail .artisan-renderings .artisan-axonometric img {
+  object-position: center 22%;
+}
+
+.artisan-project-detail .vertex-gallery .vertex-gallery-item {
+  height: 230px;
+}
+
+.artisan-project-detail .vertex-gallery .vertex-gallery-item img {
+  height: 180px;
+}
+
+.artisan-project-detail .artisan-diagrams .vertex-gallery-item {
+  height: 280px;
+}
+
+.artisan-project-detail .artisan-diagrams .vertex-gallery-item img {
+  height: 230px;
+}
+
+.artisan-project-detail .artisan-diagrams .artisan-diagram-photo,
+.artisan-project-detail .artisan-diagrams .artisan-diagram-photo a,
+.artisan-project-detail .artisan-diagrams .artisan-diagram-photo img {
+  height: 280px;
+}
+
+.artisan-project-detail .artisan-diagrams .artisan-diagram-photo img {
   object-fit: cover;
 }
 
-#vertex-models .vertex-gallery-item img.landscape {
+#vertex-models .vertex-gallery-item,
+#vertex-models .vertex-gallery-item a,
+#vertex-models .vertex-gallery-item img,
+#artisan-models .vertex-gallery-item,
+#artisan-models .vertex-gallery-item a,
+#artisan-models .vertex-gallery-item img {
+  height: 360px;
+}
+
+#vertex-models .vertex-gallery-item img,
+#artisan-models .vertex-gallery-item img {
+  object-fit: cover;
+}
+
+#vertex-models .vertex-gallery-item img.landscape,
+#artisan-models .vertex-gallery-item img.landscape {
   object-fit: contain;
   background: #fff;
 }
