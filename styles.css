@@ -358,7 +358,21 @@ h2 {
 .card-bottom {
   right: 0;
   bottom: 105px;
+  grid-template-columns: 1fr;
+  row-gap: 4px;
   transform: rotate(3deg);
+}
+
+.card-bottom strong {
+  justify-self: start;
+  padding-right: 16px;
+  white-space: nowrap;
+}
+
+.card-bottom small {
+  grid-column: 1;
+  justify-self: end;
+  padding-left: 16px;
 }
 
 .scribble {
@@ -504,7 +518,7 @@ h2 {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 25px;
 }
 
@@ -1204,7 +1218,7 @@ main > .container {
 
 .project-grid {
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 26px;
 }
 
@@ -1240,6 +1254,10 @@ main > .container {
   place-items: center;
   background: var(--lav);
   border-bottom: 1px solid rgba(48, 57, 68, 0.1);
+}
+
+.works .project-image {
+  height: 200px;
 }
 
 .project-photo {
@@ -1321,6 +1339,11 @@ main > .container {
 .project-content {
   min-height: 140px;
   padding: 22px 24px 24px;
+}
+
+.works .project-content {
+  min-height: 0;
+  padding: 18px 20px 20px;
 }
 
 .project-header {
