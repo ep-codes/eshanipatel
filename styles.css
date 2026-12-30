@@ -1236,6 +1236,31 @@ main > .container {
 
 .webappdev-page .project-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.webappdev-page .project-image {
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 16 / 9;
+}
+
+.webappdev-page .project-photo {
+  object-fit: contain;
+  background: #fff;
+}
+
+.webappdev-page .project-content {
+  min-height: 0;
+  padding: 18px 20px 20px;
+}
+
+.webappdev-page .project-tags {
+  gap: 10px;
+}
+
+.webappdev-page .project-tags .tag {
+  margin-top: 0;
 }
 
 .illustrations-page .project-grid {
@@ -1517,6 +1542,10 @@ main > .container {
   .uiux-grid .project-card-pintora {
     grid-template-columns: minmax(0, 2.1fr) minmax(240px, 0.7fr);
   }
+
+  .webappdev-page .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 760px) {
@@ -1533,6 +1562,10 @@ main > .container {
 
   .uiux-grid {
     columns: 1;
+  }
+
+  .webappdev-page .project-grid {
+    grid-template-columns: 1fr;
   }
 
 }
@@ -1572,6 +1605,10 @@ main > .container {
   }
 
   .uiux-grid .project-image {
+    height: auto !important;
+  }
+
+  .webappdev-page .project-image {
     height: auto !important;
   }
 
