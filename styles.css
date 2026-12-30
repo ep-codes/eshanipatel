@@ -1190,7 +1190,7 @@ main > .container {
   display: inline-block;
   margin: -24px 0 38px;
   color: var(--ink);
-  font-size: 0.88rem;
+  font-size: 1.25rem;
   font-weight: 700;
   text-decoration: underline;
   text-underline-offset: 5px;
@@ -1220,6 +1220,16 @@ main > .container {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 26px;
+}
+
+.architecture-project-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 850px) {
+  .architecture-project-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 
@@ -1355,7 +1365,7 @@ main > .container {
 }
 
 .project-title {
-  margin: 8;
+  margin: 0 0 8px;
   font-size: 1.3rem;
   line-height: 1.15;
   font-weight: 700;
@@ -1394,33 +1404,96 @@ main > .container {
 }
 
 .uiux-grid {
-  align-items: start;
+  display: block;
+  columns: 3;
+  column-gap: 24px;
 }
 
-.uiux-grid .project-card:nth-child(1) .project-image {
-  height: 330px;
+.uiux-grid .project-card {
+  display: inline-block;
+  width: 100%;
+  margin: 0 0 24px;
+  break-inside: avoid;
+  vertical-align: top;
+  overflow: hidden;
+  border-radius: 28px;
 }
 
-.uiux-grid .project-card:nth-child(2) .project-image {
-  height: 210px;
-}
-
-.uiux-grid .project-card:nth-child(3) .project-image {
-  height: 220px;
-}
-
-.uiux-grid .project-card:nth-child(4) .project-image {
-  height: 320px;
-}
-
-.uiux-grid .project-card:nth-child(5) {
-  grid-column: 1 / -1;
+.uiux-grid .project-card-pintora {
   display: grid;
-  grid-template-columns: 2fr 1fr;
+  grid-template-columns: minmax(0, 2.4fr) minmax(260px, 0.75fr);
+  align-items: stretch;
+  column-span: all;
 }
 
-.uiux-grid .project-card:nth-child(5) .project-image {
-  height: 250px;
+.uiux-grid .project-content {
+  min-height: 0;
+  padding: 18px 20px 20px;
+}
+
+.uiux-grid .project-image {
+  position: relative;
+  display: block;
+  height: auto;
+  min-height: 0;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  margin: 12px;
+  border-bottom: 0;
+  border-radius: 18px;
+}
+
+.uiux-grid .project-photo {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  background: #fff;
+}
+
+.uiux-grid .project-card-pintora .project-image {
+  aspect-ratio: 1.85 / 1;
+  align-self: center;
+}
+
+.uiux-grid .project-card-pintora .project-photo {
+  transform: scale(1.22);
+}
+
+.uiux-grid .project-card-pintora .project-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 28px;
+}
+
+.uiux-grid .project-card-pintora .project-title {
+  flex-grow: 0;
+}
+
+.uiux-grid .project-card-pintora .tag {
+  align-self: flex-start;
+}
+
+.uiux-grid .project-photo-nightwatch {
+  transform: scale(1.18);
+}
+
+.uiux-grid .project-photo-logo {
+  transform: scale(1.25);
+}
+
+.uiux-grid .project-image-sketch {
+  aspect-ratio: 4 / 5;
+}
+
+.uiux-grid .project-photo-sketch {
+  object-fit: contain;
+}
+
+.uiux-grid .tag {
+  margin-top: 12px;
 }
 
 .tag {
@@ -1436,24 +1509,57 @@ main > .container {
   text-transform: uppercase;
 }
 
+@media (max-width: 1050px) {
+  .uiux-grid {
+    columns: 2;
+  }
+
+  .uiux-grid .project-card-pintora {
+    grid-template-columns: minmax(0, 2.1fr) minmax(240px, 0.7fr);
+  }
+}
+
 @media (max-width: 760px) {
   .main {
     width: min(calc(100% - 30px), 620px);
     padding-top: 44px;
   }
 
-  .project-grid {
+  .project-grid,
+  .architecture-project-grid {
     grid-template-columns: 1fr;
     gap: 24px;
   }
 
-  .uiux-grid .project-card:nth-child(n) {
-    grid-column: auto;
+  .uiux-grid {
+    columns: 1;
   }
 
-  .uiux-grid .project-card:nth-child(5) {
-    display: block;
+}
+
+@media (max-width: 620px) {
+  .uiux-grid .project-card-pintora {
+    grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
   }
+
+  .uiux-grid .project-card-pintora .project-image {
+    aspect-ratio: 4 / 3;
+  }
+
+  .uiux-grid .project-card-pintora .project-photo {
+    object-fit: contain;
+    transform: none;
+  }
+
+  .uiux-grid .project-card-pintora .project-content {
+    padding: 12px;
+  }
+
+  .uiux-grid .project-card-pintora .project-description {
+    font-size: 0.78rem;
+    line-height: 1.35;
+  }
+
 }
 
 @media (max-width: 470px) {
@@ -1463,6 +1569,10 @@ main > .container {
 
   .project-image {
     height: 220px !important;
+  }
+
+  .uiux-grid .project-image {
+    height: auto !important;
   }
 
   .project-content {
