@@ -1446,6 +1446,7 @@ main > .container {
   vertical-align: top;
   overflow: hidden;
   border-radius: 28px;
+  cursor: pointer;
 }
 
 .uiux-grid .project-card-pintora {
@@ -1479,6 +1480,58 @@ main > .container {
   height: 100%;
   object-fit: cover;
   background: #fff;
+}
+
+.uiux-grid .project-image::before {
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  background: rgba(22, 27, 33, 0.42);
+  content: "";
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s ease;
+}
+
+.project-image-hint {
+  position: absolute;
+  z-index: 2;
+  top: 50%;
+  left: 50%;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: var(--paper);
+  color: var(--ink);
+  font-size: 0.82rem;
+  font-weight: 600;
+  white-space: nowrap;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, calc(-50% + 8px));
+  transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.project-image-hint svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-width: 1.8;
+}
+
+.uiux-grid .project-card:hover .project-image::before,
+.uiux-grid .project-card:focus-visible .project-image::before {
+  opacity: 1;
+}
+
+.uiux-grid .project-card:hover .project-image-hint,
+.uiux-grid .project-card:focus-visible .project-image-hint {
+  opacity: 1;
+  transform: translate(-50%, -50%);
 }
 
 .uiux-grid .project-card-pintora .project-image {
@@ -1523,6 +1576,65 @@ main > .container {
 
 .uiux-grid .tag {
   margin-top: 12px;
+}
+
+.uiux-lightbox {
+  width: min(1200px, calc(100vw - 32px));
+  max-width: none;
+  max-height: calc(100vh - 32px);
+  max-height: calc(100dvh - 32px);
+  padding: 22px;
+  border: 1px solid var(--ink);
+  border-radius: 22px;
+  background: var(--paper);
+  color: var(--ink);
+  box-shadow: var(--shadow);
+}
+
+.uiux-lightbox::backdrop {
+  background: rgba(22, 27, 33, 0.82);
+}
+
+.uiux-lightbox-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+}
+
+.uiux-lightbox-heading .eyebrow {
+  margin: 0;
+}
+
+.uiux-lightbox-close {
+  display: grid;
+  width: 42px;
+  height: 42px;
+  place-items: center;
+  padding: 0;
+  border: 1px solid var(--ink);
+  border-radius: 50%;
+  appearance: none;
+  background: transparent;
+  color: var(--ink);
+  font-size: 1.7rem;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.uiux-lightbox-image {
+  display: block;
+  width: 100%;
+  max-height: calc(100vh - 220px);
+  max-height: calc(100dvh - 220px);
+  margin: 12px auto 8px;
+  object-fit: contain;
+}
+
+.uiux-lightbox-description {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
 }
 
 .tag {

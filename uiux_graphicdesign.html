@@ -72,20 +72,22 @@
         
           <!-- Add UI/UX and graphic design project cards here -->
 
-      <article class="project-card project-card-pintora">
+      <a class="project-card project-card-pintora" href="webapp/pintora.html" aria-label="View Pintora project details">
         <div class="project-image">
           <img class="project-photo" src="webapp/pintora/Pintora_dashboard.png" alt="Pintora dashboard cover image">
+          <span class="project-image-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg>View project</span>
         </div>
         <div class="project-content">
           <h2 class="project-title">Pintora</h2>
           <p class="project-description">An interactive art-learning platform that makes learning art more accessible through free tutorials, creative resources, color theory, and material guides. Users can learn at their own pace, share their recreations, and connect with a community of fellow artists.</p>
           <span class="tag">Figma</span>
         </div>
-      </article>
+      </a>
 
-      <article class="project-card">
+      <a class="project-card" href="webapp/nightwatch.html" aria-label="View Night Watch project details">
         <div class="project-image">
           <img class="project-photo project-photo-nightwatch" src="design/nightwatch.jpg" alt="Night Watch cover image">
+          <span class="project-image-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"></path></svg>View project</span>
         </div>
         <div class="project-content">
           <h2 class="project-title">Night Watch</h2>
@@ -93,11 +95,12 @@
           <span class="tag">Figma</span>
           <span class="tag">User Research</span>
         </div>
-      </article>
+      </a>
     
-      <article class="project-card">
+      <article class="project-card" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Enlarge HustleHUB logo image">
         <div class="project-image">
           <img class="project-photo project-photo-logo" src="design/HustleHub_logo.png" alt="HustleHUB logo with a briefcase icon">
+          <span class="project-image-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>View</span>
         </div>
         <div class="project-content">
           <h2 class="project-title">HustleHUB Logo</h2>
@@ -106,9 +109,10 @@
         </div>
       </article>
         
-      <article class="project-card">
+      <article class="project-card" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Enlarge Cross-Media Design project image">
         <div class="project-image project-image-sketch">
           <img class="project-photo project-photo-sketch" src="design/Concept_Sketching.png" alt="Cross-Media Design cover image">
+          <span class="project-image-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>View</span>
         </div>
         <div class="project-content">
           <h2 class="project-title">Cross-Media Design</h2>
@@ -119,9 +123,10 @@
         </div>
       </article>
     
-      <article class="project-card">
+      <article class="project-card" role="button" tabindex="0" aria-haspopup="dialog" aria-label="Enlarge RTPA logo image">
         <div class="project-image">
           <img class="project-photo project-photo-logo" src="design/rtpa_logo.png" alt="RTPA logo">
+          <span class="project-image-hint" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>View</span>
         </div>
         <div class="project-content">
           <h2 class="project-title">RTPA Logo</h2>
@@ -135,6 +140,15 @@
         </section>
       </div>
     </main>
+
+  <dialog class="uiux-lightbox" id="uiux-lightbox" aria-labelledby="uiux-lightbox-title" aria-describedby="uiux-lightbox-description">
+    <div class="uiux-lightbox-heading">
+      <p class="eyebrow" id="uiux-lightbox-title"></p>
+      <button class="uiux-lightbox-close" type="button" aria-label="Close enlarged image">×</button>
+    </div>
+    <img class="uiux-lightbox-image" id="uiux-lightbox-image" alt="">
+    <p class="uiux-lightbox-description" id="uiux-lightbox-description"></p>
+  </dialog>
     
 <footer class="site-footer">
   <div class="container footer-inner">
@@ -192,6 +206,46 @@
       if (!mobileLinks?.contains(event.target) && !menuToggle?.contains(event.target)) {
         mobileLinks?.classList.remove('open');
         menuToggle?.setAttribute('aria-expanded', 'false');
+      }
+    });
+
+    const uiuxLightbox = document.querySelector('#uiux-lightbox');
+    const uiuxLightboxImage = document.querySelector('#uiux-lightbox-image');
+    const uiuxLightboxTitle = document.querySelector('#uiux-lightbox-title');
+    const uiuxLightboxDescription = document.querySelector('#uiux-lightbox-description');
+    const openUiuxLightbox = (card) => {
+      const image = card.querySelector('.project-photo');
+      const title = card.querySelector('.project-title');
+      const description = card.querySelector('.project-description');
+
+      if (!image || !title || !description) {
+        return;
+      }
+
+      uiuxLightboxImage.src = image.src;
+      uiuxLightboxImage.alt = image.alt;
+      uiuxLightboxTitle.textContent = title.textContent.trim();
+      uiuxLightboxDescription.textContent = description.textContent.trim();
+      uiuxLightbox.showModal();
+    };
+
+    document.querySelectorAll('.uiux-grid article.project-card').forEach((card) => {
+      card.addEventListener('click', () => openUiuxLightbox(card));
+      card.addEventListener('keydown', (event) => {
+        if (event.key === 'Enter' || event.key === ' ') {
+          event.preventDefault();
+          openUiuxLightbox(card);
+        }
+      });
+    });
+
+    document.querySelector('.uiux-lightbox-close')?.addEventListener('click', () => {
+      uiuxLightbox.close();
+    });
+
+    uiuxLightbox?.addEventListener('click', (event) => {
+      if (event.target === uiuxLightbox) {
+        uiuxLightbox.close();
       }
     });
   </script>

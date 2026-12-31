@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Night Watch is a social movie and TV tracking app designed by Eshani Patel.">
+  <title>Night Watch — Eshani Patel</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../webapp/webapp_styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="logo" href="../index.html">Eshani Patel</a>
+      <div class="nav-center">
+        <a href="../index.html">Home</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
+            Works <span>▾</span>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="../architecture.html">Architecture</a>
+            <a href="../uiux_graphicdesign.html">UI/UX &amp; Graphic Design</a>
+            <a href="../WebAppDev.html">Web &amp; App Development</a>
+            <a href="../illustrations.html">Illustrations</a>
+          </div>
+        </div>
+        <a href="../WebsiteResume_2026.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+        <a href="../index.html#contact">Contact</a>
+      </div>
+      <a class="nav-cta" href="https://www.linkedin.com/in/eshani-patel/" target="_blank" rel="noopener noreferrer">Let's connect <span>↗</span></a>
+    </nav>
+  </header>
+
+  <main class="project-detail-main">
+    <a class="project-back" href="../WebAppDev.html">← Back to Web &amp; App Development</a>
+
+    <section class="project-hero">
+      <div class="project-hero-copy">
+        <p class="eyebrow">UI/UX &amp; App Design</p>
+        <h1 class="project-hero-title">Night Watch</h1>
+        <p class="project-hero-description">A social movie and TV tracking app for organizing watchlists, sharing reviews, and discussing what you watch without spoilers.</p>
+      </div>
+      <div class="project-hero-image">
+        <img src="../design/nightwatch.jpg" alt="Night Watch welcome screen with sign-up and log-in options">
+      </div>
+    </section>
+
+    <section class="case-section about-section">
+      <div class="project-section-heading">
+        <div>
+          <p class="eyebrow">01 • ABOUT</p>
+          <h2>The project.</h2>
+        </div>
+      </div>
+
+      <div class="about-layout">
+        <div class="about-card">
+          <p>Night Watch is a social movie and TV tracking app where users can organize customizable watchlists, rate and review what they watch, and share their thoughts through spoiler-safe discussions and hot takes.</p>
+        </div>
+
+        <aside class="glance-card">
+          <div class="glance-item">
+            <strong>TYPE</strong>
+            <span>Social Movie &amp; TV Tracking App</span>
+          </div>
+          <div class="glance-item">
+            <strong>TOOLS &amp; METHODS</strong>
+            <span>Figma, User Research</span>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="project-section">
+      <div class="project-section-heading">
+        <p class="eyebrow">02 • FEATURES</p>
+        <h2>Made for movie fans.</h2>
+      </div>
+      <div class="tech-grid">
+        <article class="tech-card">
+          <h3>Custom watchlists</h3>
+          <p>Organize movies and shows into watchlists that fit your interests.</p>
+        </article>
+        <article class="tech-card">
+          <h3>Ratings &amp; reviews</h3>
+          <p>Rate and review the movies and TV shows you watch.</p>
+        </article>
+        <article class="tech-card">
+          <h3>Spoiler-safe discussions</h3>
+          <p>Share hot takes and discuss what you watch while keeping spoilers safe.</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="project-next">
+      <a href="../WebAppDev.html">← All Web &amp; App Development projects</a>
+      <a href="pintora.html">Pintora →</a>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2027 Eshani Patel</span>
+      <div>
+        <a href="https://www.linkedin.com/in/eshani-patel/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:eshani2020@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const dropdown = document.querySelector('.nav-dropdown');
+    const toggle = document.querySelector('.nav-dropdown-toggle');
+    toggle?.addEventListener('click', () => {
+      const open = dropdown.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    document.addEventListener('click', (event) => {
+      if (!dropdown?.contains(event.target)) {
+        dropdown?.classList.remove('open');
+        toggle?.setAttribute('aria-expanded', 'false');
+      }
+    });
+  </script>
+</body>
+</html>
