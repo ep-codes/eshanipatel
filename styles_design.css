@@ -179,12 +179,12 @@ button {
 .social-links a {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 10px 15px;
+  gap: 9px;
+  padding: 12px 18px;
   border: 1px solid #30394440;
   border-radius: 999px;
   color: var(--ink);
-  font-size: 0.8rem;
+  font-size: 1rem;
   text-decoration: none;
   transition: background 0.2s ease, transform 0.2s ease;
 }
@@ -195,8 +195,8 @@ button {
 }
 
 .social-links svg {
-  width: 18px;
-  height: 18px;
+  width: 24px;
+  height: 24px;
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
@@ -265,13 +265,13 @@ button {
 }
 
 .filter-button {
-  padding: 7px 13px;
+  padding: 9px 15px;
   border: 1px solid #e9afa7;
   border-radius: 999px;
   background: transparent;
   color: var(--ink);
   cursor: pointer;
-  font-size: 0.72rem;
+  font-size: 0.8rem;
   white-space: nowrap;
   transition: 0.2s ease;
 }
