@@ -1712,17 +1712,22 @@ main > .container {
 #vertex-models .vertex-gallery-item img,
 #artisan-models .vertex-gallery-item,
 #artisan-models .vertex-gallery-item a,
-#artisan-models .vertex-gallery-item img {
+#artisan-models .vertex-gallery-item img,
+#auburn-models .vertex-gallery-item,
+#auburn-models .vertex-gallery-item a,
+#auburn-models .vertex-gallery-item img {
   height: 360px;
 }
 
 #vertex-models .vertex-gallery-item img,
-#artisan-models .vertex-gallery-item img {
+#artisan-models .vertex-gallery-item img,
+#auburn-models .vertex-gallery-item img {
   object-fit: cover;
 }
 
 #vertex-models .vertex-gallery-item img.landscape,
-#artisan-models .vertex-gallery-item img.landscape {
+#artisan-models .vertex-gallery-item img.landscape,
+#auburn-models .vertex-gallery-item img.landscape {
   object-fit: contain;
   background: #fff;
 }
