@@ -145,6 +145,16 @@ button {
   background: var(--butter);
 }
 
+.nav-cta {
+  justify-self: end;
+  padding: 9px 15px;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  text-decoration: none;
+  font-size: 0.8rem;
+  background: #fff;
+}
+
 .menu-toggle,
 .mobile-links {
   display: none;
