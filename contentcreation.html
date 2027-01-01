@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Content creation work by Eshani Patel.">
+  <title>Content Creation — Eshani Patel</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500&family=Pacifico&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary navigation">
+      <a class="logo" href="index.html" aria-label="Eshani Patel home">Eshani Patel</a>
+
+      <div class="nav-center">
+        <a href="index.html">Home</a>
+        <div class="nav-dropdown">
+          <button class="nav-dropdown-toggle" type="button" aria-expanded="false">
+            Works <span class="caret">▾</span>
+          </button>
+          <div class="nav-dropdown-menu">
+            <a href="architecture.html">Architecture</a>
+            <a href="uiux_graphicdesign.html">UI/UX &amp; Graphic Design</a>
+            <a href="WebAppDev.html">Web &amp; App Development</a>
+            <a href="illustrations.html">Illustrations</a>
+            <a class="active" href="contentcreation.html">Content Creation</a>
+          </div>
+        </div>
+        <a href="WebsiteResume_2026.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+
+      <a class="nav-cta" href="https://www.linkedin.com/in/eshani-patel/" target="_blank" rel="noopener noreferrer">Let's connect <span>↗</span></a>
+
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="nav-links">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span class="sr-only">Open navigation</span>
+      </button>
+
+      <div class="mobile-links" id="nav-links">
+        <a href="index.html">Home</a>
+        <div class="mobile-dropdown">
+          <button class="mobile-dropdown-toggle" type="button" aria-expanded="false">
+            Works <span class="caret">▾</span>
+          </button>
+          <div class="mobile-dropdown-menu">
+            <a href="architecture.html">Architecture</a>
+            <a href="uiux_graphicdesign.html">UI/UX &amp; Graphic Design</a>
+            <a href="WebAppDev.html">Web &amp; App Development</a>
+            <a href="illustrations.html">Illustrations</a>
+            <a class="active" href="contentcreation.html">Content Creation</a>
+          </div>
+        </div>
+        <a href="WebsiteResume_2026.pdf" target="_blank" rel="noopener noreferrer">Resume</a>
+        <a href="index.html#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main class="main">
+    <div class="container">
+      <h1 class="page-title lav">Content Creation.</h1>
+
+      <section class="project-grid" aria-label="Content creation projects">
+        <article class="project-card">
+          <div class="project-image project-image-placeholder" aria-label="Social media campaign preview">
+            <span class="project-placeholder-mark" aria-hidden="true">S</span>
+          </div>
+          <div class="project-content">
+            <h2 class="project-title">@eshanii.patell</h2>
+            <p class="project-description">A creative lifestyle and content platform sharing snippets of everyday life, personal experiences, humor, and creative interests. Through relatable videos, lifestyle content, and storytelling, I aim to build an engaging community while sharing my journey as a creative and architecture student.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image project-image-placeholder" aria-label="Short-form video preview">
+            <span class="project-placeholder-mark" aria-hidden="true">V</span>
+          </div>
+          <div class="project-content">
+            <h2 class="project-title">@EP.palette</h2>
+            <p class="project-description">A creative space dedicated to exploring art through traditional and digital mediums, including watercolor, gouache, acrylic, and digital illustration. Showcasing original artwork, creative experiments, and artistic processes, this platform celebrates creativity, self-expression, and the joy of making art.</p>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image project-image-placeholder" aria-label="Digital editorial preview">
+            <span class="project-placeholder-mark" aria-hidden="true">E</span>
+          </div>
+          <div class="project-content">
+            <h2 class="project-title">@EP.mehndi</h2>
+            <p class="project-description">A platform showcasing my passion for mehndi and intricate henna designs, ranging from traditional patterns to contemporary, custom creations. Through detailed designs and creative explorations, I share the artistry, craftsmanship, and beauty behind each piece.</p>
+          </div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2027 Eshani Patel</span>
+      <div>
+        <a href="https://www.linkedin.com/in/eshani-patel/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="mailto:eshani2020@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mobileLinks = document.querySelector('.mobile-links');
+    const navDropdown = document.querySelector('.nav-dropdown');
+    const navDropdownToggle = document.querySelector('.nav-dropdown-toggle');
+    const mobileDropdown = document.querySelector('.mobile-dropdown');
+    const mobileDropdownToggle = document.querySelector('.mobile-dropdown-toggle');
+
+    const closeDesktopDropdown = () => {
+      navDropdown?.classList.remove('open');
+      navDropdownToggle?.setAttribute('aria-expanded', 'false');
+    };
+
+    const closeMobileDropdown = () => {
+      mobileDropdown?.classList.remove('open');
+      mobileDropdownToggle?.setAttribute('aria-expanded', 'false');
+    };
+
+    menuToggle?.addEventListener('click', () => {
+      const isOpen = mobileLinks?.classList.contains('open');
+      mobileLinks?.classList.toggle('open', !isOpen);
+      menuToggle.setAttribute('aria-expanded', String(!isOpen));
+    });
+
+    navDropdownToggle?.addEventListener('click', () => {
+      const isOpen = navDropdown.classList.contains('open');
+      navDropdown.classList.toggle('open', !isOpen);
+      navDropdownToggle.setAttribute('aria-expanded', String(!isOpen));
+    });
+
+    mobileDropdownToggle?.addEventListener('click', () => {
+      const isOpen = mobileDropdown.classList.contains('open');
+      mobileDropdown.classList.toggle('open', !isOpen);
+      mobileDropdownToggle.setAttribute('aria-expanded', String(!isOpen));
+    });
+
+    document.addEventListener('click', (event) => {
+      if (!navDropdown?.contains(event.target)) closeDesktopDropdown();
+      if (!mobileDropdown?.contains(event.target)) closeMobileDropdown();
+      if (!mobileLinks?.contains(event.target) && !menuToggle?.contains(event.target)) {
+        mobileLinks?.classList.remove('open');
+        menuToggle?.setAttribute('aria-expanded', 'false');
+      }
+    });
+  </script>
+</body>
+</html>
